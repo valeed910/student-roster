@@ -1,6 +1,7 @@
 import { useState } from "react";
 import StudentsPage from "./pages/StudentsPage";
 import AttendancePage from "./pages/AttendancePage";
+import ReportPage from "./pages/ReportPage";
 
 function App() {
   const [activePage, setActivePage] = useState("students");
@@ -8,6 +9,7 @@ function App() {
     <div className="container">
       <header>
         <h1>StudentRoster</h1>
+        <p>Student records, daily attendance and monthly reports</p>
       </header>
       <nav className="tabs">
         <button
@@ -24,9 +26,18 @@ function App() {
         >
           Mark Attendance
         </button>
+        <button
+          type="button"
+          className={activePage === "report" ? "active" : ""}
+          onClick={() => setActivePage("report")}
+        >
+          Monthly Report
+        </button>
+        
       </nav>
       {activePage === "students" && <StudentsPage />}
       {activePage === "attendance" && <AttendancePage />}
+      {activePage === "report" && <ReportPage />}
     </div>
   );
 }
