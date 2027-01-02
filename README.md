@@ -143,5 +143,5 @@ Working days are counted by excluding Sundays and holidays. Attendance percentag
 ## Links
 
 - GitHub: https://github.com/valeed910/student-roster
-- Google Drive: https://drive.google.com/drive/folders/1fhillcCfV9CTS_mBryJEl_1YFDLRq7vz9?usp=sharing
+- Google Drive: https://drive.google.com/drive/folders/1fhIlcCfV9CTS_mBryJEI_1YFDLRq7vz9
 
