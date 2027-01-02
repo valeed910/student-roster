@@ -54,7 +54,6 @@ function StudentsPage() {
       setClassFilter(studentData.className);
       loadStudents(studentData.className);
     } catch (err) {
-      // Backend messages like the duplicate roll number 409 show here.
       setError(err.message);
     }
   };

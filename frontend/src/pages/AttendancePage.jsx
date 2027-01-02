@@ -67,7 +67,6 @@ function AttendancePage() {
     setSaving(true);
     try {
       if (alreadyMarked) {
-        // Edit mode: update only the students whose status changed.
         const changedRecords = records.filter(
           (record) => record.attendanceId && record.status !== record.originalStatus
         );
@@ -96,7 +95,6 @@ function AttendancePage() {
       }
       await loadAttendance();
     } catch (err) {
-      // Backend messages like future date, Sunday or holiday show here.
       setError(err.message);
     } finally {
       setSaving(false);
